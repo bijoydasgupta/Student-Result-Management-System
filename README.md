@@ -1,4 +1,5 @@
 # Student Result Management System
+Tech stack: HTML, CSS, JavaScript, PHP, MySQL
 
 An academic results portal for managing students, parents, teachers, courses,
 attendance, marks, and published report cards. The project includes role-based
